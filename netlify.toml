@@ -1,0 +1,11 @@
+[[redirects]]
+  from = "https://aflechas.me/*"
+  to = "https://www.aflechas.dev/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.aflechas.me/*"
+  to = "https://www.aflechas.dev/:splat"
+  status = 301
+  force = true

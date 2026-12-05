@@ -17,7 +17,7 @@
   "devDependencies": {
     "npm-check-updates": "^23.1.1",
     "typescript": "^7.0.2",
-    "vite": "^8.3.4",
+    "vite": "^8.4.1",
     "vite-plugin-pwa": "^2.0.0",
     "workbox-core": "^7.4.1",
     "workbox-expiration": "^7.4.1",
