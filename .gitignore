@@ -30,3 +30,7 @@ yarn-error.log*
 CLAUDE.md
 .claude/
 
+# Agent setup
+/.agents/
+/AGENTS.md
+/skills-lock.json
